@@ -1,13 +1,13 @@
 {% set name = "job-pool" %}
-{% set version = "0.3.4" %}
+{% set version = "0.4.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/job_pool-{{ version }}.tar.gz
-  sha256: 7f88bffe74b4ed771ae67c855b1df482597c8e29057f6e7ac2fa6bc447b235ee
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/job_pool-{{ version }}.tar.gz
+  sha256: ff6bc293d477801e498d4d3122e06d07eaec1e774dcc2db234084810fe94f6e2
 
 build:
   noarch: python
